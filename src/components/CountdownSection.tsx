@@ -57,7 +57,7 @@ export function CountdownSection() {
             {timeLeft.reached ? 'Chegou o grande dia!' : 'Contagem regressiva'}
           </h2>
           <p className="section-subtitle">
-            24 de janeiro de 2027 · às 10h00 (horário de Brasília)
+            23 de janeiro de 2027 · às 10h00 (horário de Brasília)
           </p>
 
           {!timeLeft.reached && (

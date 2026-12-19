@@ -1,11 +1,5 @@
 As 13 fotos já estão incluídas nesta pasta (public/assets/) com os nomes exatos:
 
-FOTOS DA BIANCA / CASAL:
-- 7a727e37-6c45-48da-98f4-a2fd6cb03404.jpg  (Hero principal em arco)
-- osbirais.jpg                              (Destaque editorial na seção Futura Sra. Birais)
-- sra-birais.jpg                            (Card vaca Highland escocesa)
-- os-birais.jpg                             (Card polaroid do casal em festa)
-
 FOTOS DA CHÁCARA CARACOL (ordem do carrossel):
 1. image_c41e3f.jpg  (Piscinas com cascata)
 2. image_c4212a.jpg  (Entrada arborizada e campo gramado)

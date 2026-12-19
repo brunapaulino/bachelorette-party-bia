@@ -12,9 +12,9 @@ export const SITE_CONFIG = {
   organizerWhatsappDisplay: '(11) 94536-8403',
 
   // Datas oficiais (Horário de Brasília, UTC-3)
-  eventStartIso: '2027-01-24T10:00:00-03:00',
-  eventStartUtcIcs: '20270124T130000Z',
-  eventEndUtcIcs: '20270125T130000Z',
+  eventStartIso: '2027-01-23T10:00:00-03:00',
+  eventStartUtcIcs: '20270123T130000Z',
+  eventEndUtcIcs: '20270124T130000Z',
   rsvpDeadlineIso: '2027-01-18T23:59:59-03:00',
   rsvpDeadlineLabel: '18 de janeiro de 2027',
 

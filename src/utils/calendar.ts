@@ -13,7 +13,7 @@ export function buildIcsContent(): string {
   const nowUtc = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const description = [
     'Despedida de Solteira da Bianca — Futura Sra. Birais.',
-    'Início: 24/01/2027 às 10h00 (opção de pernoite até a manhã de 25/01/2027).',
+    'Início: 23/01/2027 às 10h00 (opção de pernoite até a manhã de 24/01/2027).',
     'Dress code: roupas confortáveis + traje de banho (piscina).',
     'Chá de Lingerie (opcional): tamanho P/M.',
     'Evento exclusivo para adultas (+18) — não levar crianças.',

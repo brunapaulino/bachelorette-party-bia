@@ -45,9 +45,9 @@ export const EVENT_META = {
   title: 'Despedida de Solteira',
   subtitle: 'Bianca — Futura Sra. Birais',
   signature: 'Futura Sra. Birais',
-  dateRangeShort: '24 e 25 de janeiro de 2027',
-  dateHeroLabel: 'Domingo, 24 de janeiro de 2027 · a partir das 10h00',
-  overnightLabel: 'Pernoite opcional até a manhã de 25/01',
+  dateRangeShort: '23 e 24 de janeiro de 2027',
+  dateHeroLabel: 'Sábado, 23 de janeiro de 2027 · a partir das 10h00',
+  overnightLabel: 'Pernoite opcional até a manhã de 24/01',
   venueName: 'Chácara Caracol',
   streetAddress: 'Avenida Alto da Serra, 491',
   cityStateZip: 'Ribeirão Pires - SP · CEP 09445-110',
@@ -68,19 +68,39 @@ export const EVENT_META = {
   },
   storyImages: {
     ruins: {
-      src: './assets/osbirais.jpg',
-      alt: 'Bianca e Bruno abraçados diante de ruínas de pedra com arcos',
-      caption: 'Bianca & Bruno · Clima de romance clássico nas pedras',
+      src: './assets/phoebe-monica-flowers.jpg',
+      alt: 'Friends',
+      caption: 'Ensaio oficial do buquê: toda noiva merece amigas que entram na loucura junto',
     },
     highland: {
-      src: './assets/sra-birais.jpg',
-      alt: 'Bianca sorrindo ao lado de uma vaca escocesa Highland',
-      caption: 'Energia escocesa oficial da Futura Sra. Birais',
+      src: './assets/officer.jpg',
+      alt: 'Friends',
+      caption: 'Officer GoodBody aprovou essa despedida',
     },
     party: {
-      src: './assets/os-birais.jpg',
-      alt: 'Bianca e Bruno sorrindo juntos em festa',
-      caption: 'Brindes e risadas do casal que vamos celebrar',
+      src: './assets/phoebe-monica-rachel.jpg',
+      alt: 'Friends',
+      caption: 'Treino oficial: relaxando antes do grande Sim!',
+    },
+    celebration: {
+      src: './assets/reachel-wedding-dress.jpg',
+      alt: 'Friends',
+      caption: 'Proibido fugir no estilo Rachel!',
+    },
+    celebration1: {
+      src: './assets/monica-phoebe-dress.jpg',
+      alt: 'Friends',
+      caption: 'Quando as amigas topam qualquer caos de vestido de noiva',
+    },
+    celebration2: {
+      src: './assets/monica-cleaning-dress.jpg',
+      alt: 'Friends',
+      caption: 'Quando a ansiedade pro casamento bate até na hora da louça',
+    },
+    celebration3: {
+      src: './assets/monica-dress.jpg',
+      alt: 'Friends',
+      caption: 'Aprovação final da melhor amiga antes do grande Sim',
     },
   },
 } as const;
@@ -231,7 +251,7 @@ export const WEEKEND_TIMELINE: TimelineItem[] = [
   },
   {
     id: 'night',
-    period: 'Domingo · Noite',
+    period: 'Sábado · Noite',
     timeLabel: 'Sem hora para acabar',
     title: 'Fogueira, pijama e pernoite',
     description:
@@ -240,7 +260,7 @@ export const WEEKEND_TIMELINE: TimelineItem[] = [
   },
   {
     id: 'morning-after',
-    period: 'Segunda · Manhã (25/01)',
+    period: 'Domingo · Manhã (24/01)',
     timeLabel: 'Manhã seguinte',
     title: 'Café leve e despedida',
     description:
@@ -319,7 +339,7 @@ export const PACKING_CHECKLIST: ChecklistItem[] = [
   { id: 'pajamas', label: 'Pijama', hint: 'Essencial para quem for passar a noite' },
   { id: 'comfy-clothes', label: 'Roupa confortável', hint: 'Dress code oficial do dia inteiro' },
   { id: 'towel', label: 'Toalha', hint: 'Para piscina e banho' },
-  { id: 'bedding', label: 'Roupa de cama e travesseiro', hint: 'Para o pernoite de 24 para 25/01' },
+  { id: 'bedding', label: 'Roupa de cama e travesseiro', hint: 'Para o pernoite de 23 para 24/01' },
   { id: 'sunscreen', label: 'Protetor solar', hint: 'Área externa e campo gramado' },
   { id: 'flipflops', label: 'Chinelo', hint: 'Conforto total pela chácara' },
 ];

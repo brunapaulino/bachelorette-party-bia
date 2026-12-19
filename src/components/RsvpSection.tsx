@@ -14,7 +14,7 @@ interface RsvpSectionProps {
 
 function buildWhatsappUrl(form: RsvpFormState): string {
   const lines = [
-    'Olá, Bruna! Quero confirmar minha presença na Despedida de Solteira da Bianca (24 e 25/01/2027) ✨',
+    'Olá, Bruna! Quero confirmar minha presença na Despedida de Solteira da Bianca (23 e 24/01/2027) ✨',
     '',
     `Nome: ${form.name.trim()}`,
     `Vai passar a noite? ${form.overnight === 'Sim' ? 'Sim, vou dormir lá' : 'Não, volto no mesmo dia'}`,
@@ -123,7 +123,7 @@ export function RsvpSection({ onNotify }: RsvpSectionProps) {
                       checked={form.overnight === 'Sim'}
                       onChange={() => setForm((prev) => ({ ...prev, overnight: 'Sim' }))}
                     />
-                    Sim, vou dormir lá (24→25/01)
+                    Sim, vou dormir lá (23→24/01)
                   </label>
                   <label
                     className={`radio-pill ${form.overnight === 'Não' ? 'radio-pill--active' : ''}`}
