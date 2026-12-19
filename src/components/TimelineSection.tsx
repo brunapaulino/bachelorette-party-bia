@@ -25,7 +25,7 @@ export function TimelineSection() {
       <div className="container container--narrow">
         <div className="section-header">
           <p className="eyebrow">Roteiro do encontro</p>
-          <h2 className="section-title">De 24 a 25 de janeiro</h2>
+          <h2 className="section-title">De 23 a 24 de janeiro</h2>
           <p className="section-subtitle">
             Começamos no sábado às 10h00 e seguimos sem pressa — quem quiser pode ficar para
             dormir e encerrar na manhã de domingo.
