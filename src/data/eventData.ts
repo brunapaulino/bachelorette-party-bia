@@ -215,7 +215,7 @@ export const CHACARA_GALLERY: GalleryItem[] = [
 export const WEEKEND_TIMELINE: TimelineItem[] = [
   {
     id: 'arrival',
-    period: 'Domingo · Manhã',
+    period: 'Sábado · Manhã (23/01)',
     timeLabel: '10h00',
     title: 'Chegada e boas-vindas',
     description:
@@ -224,7 +224,7 @@ export const WEEKEND_TIMELINE: TimelineItem[] = [
   },
   {
     id: 'pool',
-    period: 'Domingo · Final da manhã',
+    period: 'Sábado · Final da manhã',
     timeLabel: 'Manhã / Início da tarde',
     title: 'Piscina, sol e trilha sonora retrô',
     description:
@@ -233,7 +233,7 @@ export const WEEKEND_TIMELINE: TimelineItem[] = [
   },
   {
     id: 'food',
-    period: 'Domingo · Almoço e petiscos',
+    period: 'Sábado · Almoço e petiscos',
     timeLabel: 'Tarde livre',
     title: 'Comes & bebes liberados',
     description:
@@ -242,7 +242,7 @@ export const WEEKEND_TIMELINE: TimelineItem[] = [
   },
   {
     id: 'dynamics',
-    period: 'Domingo · Tarde',
+    period: 'Sábado · Tarde',
     timeLabel: 'Momento principal',
     title: 'Chá de Lingerie, jogos e dinâmicas',
     description:

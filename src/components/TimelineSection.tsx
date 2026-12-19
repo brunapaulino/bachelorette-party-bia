@@ -27,8 +27,8 @@ export function TimelineSection() {
           <p className="eyebrow">Roteiro do encontro</p>
           <h2 className="section-title">De 24 a 25 de janeiro</h2>
           <p className="section-subtitle">
-            Começamos no domingo às 10h00 e seguimos sem pressa — quem quiser pode ficar para
-            dormir e encerrar na manhã de segunda-feira.
+            Começamos no sábado às 10h00 e seguimos sem pressa — quem quiser pode ficar para
+            dormir e encerrar na manhã de domingo.
           </p>
           <div className="ornament-divider" aria-hidden="true">✦</div>
         </div>
