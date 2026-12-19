@@ -1,0 +1,22 @@
+As 13 fotos já estão incluídas nesta pasta (public/assets/) com os nomes exatos:
+
+FOTOS DA BIANCA / CASAL:
+- 7a727e37-6c45-48da-98f4-a2fd6cb03404.jpg  (Hero principal em arco)
+- osbirais.jpg                              (Destaque editorial na seção Futura Sra. Birais)
+- sra-birais.jpg                            (Card vaca Highland escocesa)
+- os-birais.jpg                             (Card polaroid do casal em festa)
+
+FOTOS DA CHÁCARA CARACOL (ordem do carrossel):
+1. image_c41e3f.jpg  (Piscinas com cascata)
+2. image_c4212a.jpg  (Entrada arborizada e campo gramado)
+3. image_c42182.jpg  (Vista panorâmica do terreno — image_c421fb.jpg foi ignorada por ser duplicata)
+4. image_c42149.jpg  (Passeios cimentados e jardins)
+5. image_c421c6.jpg  (Lago da propriedade — se quiser substituir por uma versão nivelada, salve com este mesmo nome)
+6. image_c42166.jpg  (Aves da chácara)
+7. image_c421a5.jpg  (Área da fogueira à noite)
+8. image_c4223d.jpg  (Jardim ao entardecer)
+9. image_c424ec.jpg  (Área externa iluminada à noite)
+
+Para adicionar novas fotos internas (salão, quartos, mesa de sinuca/pebolim/ping pong):
+1. Salve o arquivo aqui em public/assets/.
+2. Adicione um novo item no array CHACARA_GALLERY em src/data/eventData.ts.
